@@ -25,6 +25,10 @@
       "groupName": "trigger.dev monorepo packages"
     },
     {
+      "matchSourceUrls": ["https://github.com/jcamp-code/FluentEmail"],
+      "groupName": "jcamp.fluentemail packages",
+    },
+    {
       "matchDatasources": ["nuget"],
       "description": "Group all NatchOS packages together",
       "groupName": "NatchOS",
